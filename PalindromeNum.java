@@ -20,7 +20,7 @@ public class PalindromeNum {
 
    }
      public static void main(String[] args) {
-        int x = -121;
+        int x = 121;
             isPalindrome(x);
     }
 }
