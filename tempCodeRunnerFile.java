@@ -1,20 +1,21 @@
-import java.util.*;
-public class SearchRotatedSortedArray {
-
-    public static void Search (int nums[],int target){
-        for(int i=0;i<nums.length;i++){
-            if(nums[i]==target){
-                System.out.println(i);
-                break;
-            }
-            else{
-                System.out.println("-1");
+int count1 = 0;
+        int count2 = 0;
+        for (int i = 0; i < nums.length; i++) {
+            if (nums[i] % 2 == 0) {
+                // nums[i] = 0;
+                count1++;
+            } else {
+                // nums[i] = 1;
+                count2++;
             }
         }
-    }
-    public static void main(String[] args) {
-    int nums[]={4,5,6,7,0,1,2};
+        for (int i = 0; i < nums.length; i++) {
+            if (i < count1) {
+                nums[i] = 0;
+            } else {
+                nums[i] = 1;
+            }
+        }
 
-    Search(nums,4);
-    }
-}
+        // Arrays.sort(nums);
+        return nums;
