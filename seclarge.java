@@ -21,5 +21,6 @@ public class seclarge {
         String s = "dfa112afd";
         // System.out.println(s.charAt(0));
         System.out.println(secondHighest(s));
+
     }
 }
